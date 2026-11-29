@@ -20,7 +20,7 @@ import json
 import os
 from typing import Any, Dict, List, Optional, Tuple, Union
 
-os.environ["MPLCONFIGDIR"] = "/tmp/matplotlib"
+os.environ["MPLCONFIGDIR"] = os.path.join(os.path.expanduser("~"), ".matplotlib_cache")
 
 import joblib
 import numpy as np
